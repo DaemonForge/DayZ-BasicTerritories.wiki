@@ -1,4 +1,4 @@
-```json
+```js
 {
     "ConfigVersion": "1", 
     "WhiteList": [  //White list of items that can be placed anywhere this ignores no-build zones and territories
